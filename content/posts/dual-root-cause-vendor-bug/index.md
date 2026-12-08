@@ -1,6 +1,6 @@
 ---
 title: "输出放大 35 倍的 bug：一半是我写的，一半是厂商的"
-date: 2026-12-09
+date: 2026-12-08
 slug: dual-root-cause-vendor-bug
 draft: false
 description: "persistent+rsplit 开启后 sum 输出放大 28~41 倍或 NaN。6 小时调试三个转折，终局双层归因：自己的重写器为 flat r-loop 设计、单遍形态 load 没加偏移；vendor 闭源工具链的 combine bin 缺陷（同源码 JIT 重编译正确 + 三级 MLIR 全对）。附『自 bug 与 vendor bug 的归因分界法』。"
